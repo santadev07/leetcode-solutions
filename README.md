@@ -7,6 +7,7 @@ My leetcode solutions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/santadev07/leetcode-solutions/tree/master/0001-two-sum) |
+| [0283-move-zeroes](https://github.com/santadev07/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/santadev07/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
@@ -20,6 +21,7 @@ My leetcode solutions
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/santadev07/leetcode-solutions/tree/master/0125-valid-palindrome) |
+| [0283-move-zeroes](https://github.com/santadev07/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/santadev07/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/santadev07/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
