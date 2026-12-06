@@ -19,9 +19,14 @@ My leetcode solutions
 ## Two Pointers
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/santadev07/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/santadev07/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/santadev07/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/santadev07/leetcode-solutions/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
