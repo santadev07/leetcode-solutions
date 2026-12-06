@@ -19,6 +19,7 @@ My leetcode solutions
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/santadev07/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/santadev07/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/santadev07/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -28,5 +29,6 @@ My leetcode solutions
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/santadev07/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/santadev07/leetcode-solutions/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
