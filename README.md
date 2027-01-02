@@ -16,6 +16,7 @@ My leetcode solutions
 | ------- |
 | [0001-two-sum](https://github.com/santadev07/leetcode-solutions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/santadev07/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/santadev07/leetcode-solutions/tree/master/0242-valid-anagram) |
 ## Linked List
 |  |
 | ------- |
@@ -32,11 +33,13 @@ My leetcode solutions
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/santadev07/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/santadev07/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0977-squares-of-a-sorted-array](https://github.com/santadev07/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/santadev07/leetcode-solutions/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/santadev07/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/santadev07/leetcode-solutions/tree/master/0344-reverse-string) |
 ## Binary Search
 |  |
